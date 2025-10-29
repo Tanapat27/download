@@ -1,0 +1,4 @@
+yt-dlp
+PySimpleGUI
+# Optional for mp3 conversion:
+# ffmpeg must be installed separately and available in PATH
